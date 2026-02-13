@@ -5,8 +5,11 @@ A simple, clean to-do list web application hosted on GitHub Pages. This project 
 ## ✨ Features
 
 · Task Management: Add and manage your daily to-do items.
+
 · Task Counter: Displays the number of 0 tasks remaining for quick progress tracking.
+
 · Bulk Actions: Includes a Clear Completed button to remove all finished tasks at once.
+
 · Minimal Interface: Focuses on core functionality without unnecessary complexity.
 
 ## 🚀 Live Demo
